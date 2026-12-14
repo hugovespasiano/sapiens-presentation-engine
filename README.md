@@ -79,6 +79,8 @@ O Sapiens Presentation Engine incorpora fundamentos garimpados na Mesa Estratég
    - Prompts padronizados `/watercolorart` (aquarela acadêmica fluida) e `/inkwashart` (nanquim e tons terrosos sépia) integrados ao Imagen 3 para manter a identidade visual canônica da Coleção Traço & Saber.
 4. **📖 Metodologia `Codebase to Course` (Print 302 — @rtera.techlab):**
    - Transforma a estrutura de sistemas, códigos de projetos ou fatos históricos em cursos e apresentações didáticas modulares ("Como a máquina funciona por dentro: do insumo à entrega"), gerando automaticamente o encadeamento de slides explicativos, perguntas de checagem e sínteses de fechamento.
+5. **🎞️ Vídeos Explicativos por Código (`cth9191/animate` — MIT, Ferramenta Isolada Opcional):**
+   - Referência homologada para transformar roteiros didáticos da Sapiens.IA em vídeos curtos animados quadro a quadro via `<canvas>` + FFmpeg (estilos *sketchbook*, *crosshatch/nanquim*, *cut paper* e *isométrico*), **sem depender de créditos pagos de IA de vídeo**. Mantido isolado em laboratório antes de usar em escala devido ao uso de CPU em renderizações longas.
 
 ---
 
